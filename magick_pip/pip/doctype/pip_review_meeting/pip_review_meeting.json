@@ -1,0 +1,82 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "meeting_type",
+  "scheduled_on",
+  "status",
+  "meet_link",
+  "calendar_event_url",
+  "calendar_event_id",
+  "outcome"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "default": "Review",
+   "fieldname": "meeting_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Type",
+   "options": "Review\n30-Day\n60-Day\n90-Day\nWeekly 1:1\nMonthly\nFinal"
+  },
+  {
+   "columns": 2,
+   "fieldname": "scheduled_on",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Scheduled On"
+  },
+  {
+   "columns": 1,
+   "default": "Scheduled",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Scheduled\nCompleted\nCancelled\nRescheduled"
+  },
+  {
+   "columns": 3,
+   "fieldname": "meet_link",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Google Meet Link",
+   "read_only": 1
+  },
+  {
+   "fieldname": "calendar_event_url",
+   "fieldtype": "Data",
+   "label": "Calendar Event URL",
+   "read_only": 1
+  },
+  {
+   "fieldname": "calendar_event_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Calendar Event ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "outcome",
+   "fieldtype": "Small Text",
+   "label": "Outcome"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-06-23 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "PIP",
+ "name": "PIP Review Meeting",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

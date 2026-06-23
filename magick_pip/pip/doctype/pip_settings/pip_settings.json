@@ -1,0 +1,123 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "source_section",
+  "source_evaluation_doctype",
+  "google_section",
+  "enable_google_integration",
+  "organizer_strategy",
+  "fixed_organizer_email",
+  "column_break_google",
+  "default_timezone",
+  "default_meeting_duration",
+  "credentials_section",
+  "service_account_json"
+ ],
+ "fields": [
+  {
+   "fieldname": "source_section",
+   "fieldtype": "Section Break",
+   "label": "Performance Evaluation Source"
+  },
+  {
+   "description": "Name of your magick_performance evaluation DocType. Used by the 'From Performance Evaluation' flow.",
+   "fieldname": "source_evaluation_doctype",
+   "fieldtype": "Link",
+   "label": "Source Evaluation Doctype",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "google_section",
+   "fieldtype": "Section Break",
+   "label": "Google Workspace Integration"
+  },
+  {
+   "default": "0",
+   "description": "Keep OFF until Domain-Wide Delegation is configured in the Workspace Admin Console.",
+   "fieldname": "enable_google_integration",
+   "fieldtype": "Check",
+   "label": "Enable Google Integration"
+  },
+  {
+   "default": "Line Manager",
+   "fieldname": "organizer_strategy",
+   "fieldtype": "Select",
+   "label": "Meeting Organizer",
+   "options": "Line Manager\nFixed Organizer"
+  },
+  {
+   "depends_on": "eval:doc.organizer_strategy=='Fixed Organizer'",
+   "fieldname": "fixed_organizer_email",
+   "fieldtype": "Data",
+   "label": "Fixed Organizer Email",
+   "options": "Email"
+  },
+  {
+   "fieldname": "column_break_google",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Asia/Jakarta",
+   "fieldname": "default_timezone",
+   "fieldtype": "Data",
+   "label": "Default Timezone"
+  },
+  {
+   "default": "45",
+   "fieldname": "default_meeting_duration",
+   "fieldtype": "Int",
+   "label": "Default Meeting Duration (minutes)"
+  },
+  {
+   "fieldname": "credentials_section",
+   "fieldtype": "Section Break",
+   "label": "Service Account Credentials"
+  },
+  {
+   "description": "Optional. Preferred: mount the JSON as a secret and set 'pip_google_sa_key_path' in site_config.json instead of pasting it here.",
+   "fieldname": "service_account_json",
+   "fieldtype": "Password",
+   "label": "Service Account JSON"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-06-23 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "PIP",
+ "name": "PIP Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

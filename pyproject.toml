@@ -1,0 +1,20 @@
+[project]
+name = "magick_pip"
+authors = [
+    { name = "Adam Bravia Suksma", email = "adam@example.com" },
+]
+description = "Performance Improvement Plan module for ERPNext HR (Frappe v16)"
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+    # Google libraries are OPTIONAL and only needed if you enable the meeting
+    # automation in PIP Settings. Left commented so the app installs cleanly
+    # without Google Workspace admin access.
+    # "google-api-python-client",
+    # "google-auth",
+]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
